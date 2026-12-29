@@ -1,0 +1,11 @@
+Weather,Temperature,Humidity,Wind,Play
+Sunny,Hot,High,Weak,No
+Sunny,Hot,High,Strong,No
+Overcast,Hot,High,Weak,No
+Rainy,Mid,High,Weak,Yes
+Rainy,Cool,Normal,Weak,Yes
+Overcast,Cool,Normal,Weak,Yes
+Sunny,Cool,High,Strong,No
+Sunny,Mid,Normal,Strong,No
+Rainy,Mid,Normal,Weak,Yes
+Rainy,Cool,Normal,Strong,Yes
